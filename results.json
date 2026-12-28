@@ -1,0 +1,15 @@
+{
+  "n_users": 53366,
+  "n_books": 10000,
+  "n_train_likes": 4015275,
+  "n_eval_users": 10000,
+  "best_epoch": 8,
+  "popularity_baseline": {
+    "hit_rate@10": 0.0168,
+    "ndcg@10": 0.008931170491746108
+  },
+  "matrix_factorization": {
+    "hit_rate@10": 0.0478,
+    "ndcg@10": 0.0233611295681609
+  }
+}
